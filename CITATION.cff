@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "IPv4 remaining statistics"
+type: dataset
+authors:
+  - name: "LARUS Limited"
+    website: "https://larus.net/"
+url: "https://larus.net/ipv4-remaining-statistics/"
+repository-code: "https://github.com/LARUS-Limited/ipv4-remaining-statistics"
+abstract: "The IPv4 addresses each Regional Internet Registry can still issue, the blocks each registry's file dates to every month since 1982, each registry's addresses by status, and the waiting lists. CSV and JSON, refreshed every month."
+keywords:
+  - IPv4
+  - IPv4 exhaustion
+  - IP addresses
+  - Regional Internet Registry
+  - dataset
+license: CC-BY-4.0
+date-released: "2026-12-11"
